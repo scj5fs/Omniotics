@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Headphone motion-to-sound latency rig | Steven Johnson</title>
+
+<meta name="description" content="A test rig that measures the delay between head movement and the spatial-audio (HRTF) response in headphones. Motor output validated to under 1 ms; HRTF response to under 10 ms.">
+<link rel="canonical" href="https://omniotics.com/work/headphone-latency.html">
+<meta name="author" content="Steven Johnson">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Steven Johnson | Omniotics">
+<meta property="og:title" content="Headphone motion-to-sound latency rig | Steven Johnson">
+<meta property="og:description" content="A test rig that measures the delay between head movement and the spatial-audio (HRTF) response in headphones. Motor output validated to under 1 ms; HRTF response to under 10 ms.">
+<meta property="og:url" content="https://omniotics.com/work/headphone-latency.html">
+<meta property="og:image" content="https://omniotics.com/assets/img/headphone-3.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a6b66">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/site.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="var(--accent)"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="var(--accent-ink)" stroke-width="2.6"/><circle cx="22" cy="10" r="3" fill="var(--accent-ink)"/></svg><span>Steven Johnson<small>Omniotics</small></span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main"><a href="../index.html#work" aria-current="page">Work</a><a href="../research.html">Research</a><a href="../index.html#about">About</a><a href="../resume.html">Resume</a><a class="btn" href="#contact" data-u="steven.johnson" data-d="omniotics.com"><span>Contact</span></a></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="../index.html#work">&larr; All work</a></nav>
+  <header class="cs-head">
+    <span class="label">CEVA, Inc. &middot; Test rig and measurement</span>
+    <h1>Headphone motion-to-sound latency rig</h1>
+    <p class="lede">A test rig that measures the delay between head movement and the spatial-audio (HRTF) response in headphones.</p>
+  </header>
+  <dl class="facts">
+    <div><dt>Company</dt><dd>CEVA, Inc.</dd></div>
+    <div><dt>When</dt><dd>2021 to 2023</dd></div>
+    <div><dt>Area</dt><dd>Test rig and measurement</dd></div>
+    <div><dt>Result</dt><dd>Motor output validated to under 1 ms; HRTF response to under 10 ms</dd></div>
+  </dl>
+  <div class="gallery n3"><figure><button type="button" data-full="../assets/img/headphone-1.jpg" data-caption="A headset strapped to the head simulator with printed straps" aria-label="Enlarge: A headset strapped to the head simulator with printed straps"><img src="../assets/img/headphone-1-sm.jpg" alt="A headset strapped to the head simulator with printed straps" loading="eager" decoding="async"></button><figcaption>A headset strapped to the head simulator with printed straps</figcaption></figure><figure><button type="button" data-full="../assets/img/headphone-2.jpg" data-caption="Rotation stage gearing, with test leads on the motor controller output" aria-label="Enlarge: Rotation stage gearing, with test leads on the motor controller output"><img src="../assets/img/headphone-2-sm.jpg" alt="Rotation stage gearing, with test leads on the motor controller output" loading="lazy" decoding="async"></button><figcaption>Rotation stage gearing, with test leads on the motor controller output</figcaption></figure><figure><button type="button" data-full="../assets/img/headphone-3.jpg" data-caption="Over-ear headset held by printed straps and a rotary tensioner" aria-label="Enlarge: Over-ear headset held by printed straps and a rotary tensioner"><img src="../assets/img/headphone-3-sm.jpg" alt="Over-ear headset held by printed straps and a rotary tensioner" loading="lazy" decoding="async"></button><figcaption>Over-ear headset held by printed straps and a rotary tensioner</figcaption></figure></div>
+  <div class="cs-body">
+    <article>
+      <div class="step"><span class="label">01 &middot; The problem</span><p>Head-tracked spatial audio only feels right if the sound responds quickly to head motion.</p><p>The team needed to measure the latency between a physical movement and the headphones&#x27; HRTF effect, which meant mounting headphones rigidly on prosthetic ear microphones on a moving rig.</p></div>
+      <div class="step"><span class="label">02 &middot; My approach</span><ul><li>Designed 3D-printed flexible straps that conform to the shape of each headset, so different headphones could be mounted without custom parts.</li><li>Added a rotary dial tensioner to set the clamping force precisely and repeatably.</li><li>Checked the motor controller&#x27;s analog output against a potentiometer, so the motion reference itself could be trusted before measuring the headphones.</li></ul></div>
+      <span class="label">03 &middot; The result</span>
+      <div class="outcome"><p>The motor controller output was validated to under 1 ms, and the HRTF effect was validated to under 10 ms for the best-performing chips.</p></div>
+    </article>
+    <aside class="aside" aria-label="Project details">
+      <div class="box"><h3>Skills shown</h3><ul><li>Test rig design</li><li>Measurement validation</li><li>Flexible 3D-printed parts</li><li>Cross-team support</li></ul></div>
+      <div class="box"><h3>Methods</h3><div class="tags"><span class="tag">3D printing</span><span class="tag">Motion control</span><span class="tag">Audio test</span></div></div>
+      <div class="box"><h3>Want the details?</h3><p class="muted" style="margin:0 0 12px">I'm happy to walk through the design decisions.</p><a class="btn" href="#contact" data-u="steven.johnson" data-d="omniotics.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email me</span></a></div>
+    </aside>
+  </div>
+  <nav class="next" aria-label="More projects">
+    <a href="calibration-station.html"><small>&larr; Previous</small><strong>Calibration station</strong></a>
+    <a href="pcb-pliers.html" style="text-align:right"><small>Next &rarr;</small><strong>PCB pliers</strong></a>
+  </nav>
+</div>
+<dialog class="lightbox" aria-label="Enlarged photo"><button class="close" type="button" aria-label="Close">&times;</button><img src="" alt=""><p></p></dialog>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Steven Johnson. omniotics.com</span>
+    <span><a href="https://www.linkedin.com/in/StevenJohnsonMEME" rel="me noopener">LinkedIn</a> &middot; <a href="../resume.html">Resume</a> &middot; <a href="#main">Back to top</a></span>
+  </div>
+</footer>
+<script src="../assets/site.js" defer></script>
+</body>
+</html>
